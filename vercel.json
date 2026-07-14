@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/outputs/brandtheory-site/$1"
+    }
+  ]
+}
